@@ -1,0 +1,4 @@
+now i am testing this is zed editor
+ 1. so i first tried in file explorer
+ 2. then i tried in vs code
+ 3. now im trying in zed
