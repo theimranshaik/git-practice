@@ -1,0 +1,2 @@
+so i created this new file and its not being tracked and so i need to track teh changes inside in it.
+for this i need to use the git command ---> git add test.txt {hey git! add test.txt file to track changes} 
