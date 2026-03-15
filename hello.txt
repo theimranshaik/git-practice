@@ -1,3 +1,13 @@
 hello, this is imran shaik
 
 i will be adding some more info to this document
+
+now making a big changes to this file and later will add the git commands
+
+Working Directory → Staging Area → Repository
+      (edit)          (git add)       (git commit)
+
+Meaning:
+You edit files (working directory)
+You choose what goes into the commit (git add)
+You save the snapshot (git commit)
