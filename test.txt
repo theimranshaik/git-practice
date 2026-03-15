@@ -1,2 +1,5 @@
 so i created this new file and its not being tracked and so i need to track teh changes inside in it.
 for this i need to use the git command ---> git add test.txt {hey git! add test.txt file to track changes} 
+so now open file in terminal???? or open terminal and use git add command
+now i see some differen things in  vs code
+ok its showinf a line wehre the things have been modified

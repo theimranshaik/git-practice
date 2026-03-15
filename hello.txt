@@ -24,3 +24,6 @@ git status
 after work;
 git add hello.txt
 git commin -m "add the message"
+
+----
+this is a test message and just typing some random things
