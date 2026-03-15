@@ -11,3 +11,16 @@ Meaning:
 You edit files (working directory)
 You choose what goes into the commit (git add)
 You save the snapshot (git commit)
+
+other git commands;
+git diff
+git log
+git log --oneline
+
+start with;
+git init
+git status
+
+after work;
+git add hello.txt
+git commin -m "add the message"
