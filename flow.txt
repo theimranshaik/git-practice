@@ -1,0 +1,10 @@
+so actually using git is useufl i think and i see here, when ever i add a new file to the the working directory, the vs code immediately shows the chnages section highligheted and it need to be added to track the changes
+else, it will show untracked
+
+after adding file to track changes and it is indicating that, it need to be commited
+else, it will show modiifed inidcation in vs code.
+
+so the folow will be
+1. edit the code
+2. add the changes {staging}
+3. commit the changes
